@@ -35,8 +35,8 @@ let package = Package(
     .package(url: "https://github.com/pointfreeco/swift-custom-dump", from: "1.3.2"),
     .package(url: "https://github.com/pointfreeco/swift-macro-testing", from: "0.6.0"),
     .package(
-      url: "https://github.com/maximkrouk/swift-perception",
-      branch: "cctx/shear-local"
+      url: "https://github.com/pointfreeco/swift-perception",
+      .upToNextMajor(from: "2.0.12")
     ),
     .package(url: "https://github.com/pointfreeco/swift-sharing", from: "2.10.1"),
     .package(url: "https://github.com/pointfreeco/swift-issue-reporting", from: "2.1.0"),

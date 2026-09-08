@@ -63,7 +63,7 @@ let package = Package(
     .package(url: "https://github.com/pointfreeco/swift-issue-reporting", from: "2.1.0"),
     .package(
       url: "https://github.com/maximkrouk/swift-perception",
-      branch: "cctx/myo-local"
+      branch: "cctx/shear-local"
     ),
     .package(url: "https://github.com/pointfreeco/swift-macro-testing", from: "0.7.0"),
     .package(url: "https://github.com/pointfreeco/swift-sharing", from: "2.10.1"),
